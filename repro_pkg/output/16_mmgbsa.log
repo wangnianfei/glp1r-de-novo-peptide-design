@@ -1,0 +1,199 @@
+[20:44:43] ==== WT172_r1 ====
+platform: CUDA  total charge complex: -6.00
+frames: 400 stored (50 ps apart), analysing 38 from 5.0 ns
+  f   0 5.0 ns  dE_lj= -99.54 dE_coul= -449.48 dE_gb=  452.82  dG= -96.21 kcal/mol
+  f  25 15.0 ns  dE_lj= -83.75 dE_coul= -293.17 dE_gb=  300.87  dG= -76.05 kcal/mol
+{
+  "tag": "WT172_r1",
+  "n_frames": 38,
+  "t_start_ns": 5.0,
+  "dE_lj": -90.78133006501787,
+  "dE_lj_sem": 1.1677042207302684,
+  "dG_gb": -88.40333984325868,
+  "dG_gb_sem": 1.2982159062783796,
+  "dSASA": -1035.8275558504251,
+  "dG_sa": -7.457958402123061,
+  "dG_total": -96.13310317158088,
+  "dG_total_sem": 2.233182340362686,
+  "dG_total_sd": 9.734216144140602,
+  "ncont": 198.89473684210526
+}
+[20:45:09] ---- WT172_r1 done ----
+[20:45:09] ==== WT172_r2 ====
+platform: CUDA  total charge complex: -6.00
+frames: 400 stored (50 ps apart), analysing 38 from 5.0 ns
+  f   0 5.0 ns  dE_lj= -81.94 dE_coul= -411.70 dE_gb=  409.35  dG= -84.29 kcal/mol
+  f  25 15.0 ns  dE_lj= -83.89 dE_coul= -286.37 dE_gb=  287.97  dG= -82.29 kcal/mol
+{
+  "tag": "WT172_r2",
+  "n_frames": 38,
+  "t_start_ns": 5.0,
+  "dE_lj": -80.90337887511612,
+  "dE_lj_sem": 1.23059113958379,
+  "dG_gb": -83.42356859457018,
+  "dG_gb_sem": 1.5673559677597284,
+  "dSASA": -941.6490103547607,
+  "dG_sa": -6.779872874554276,
+  "dG_total": -89.08706330838126,
+  "dG_total_sem": 2.3877380851420313,
+  "dG_total_sd": 10.407909016777433,
+  "ncont": 193.3421052631579
+}
+[20:45:34] ---- WT172_r2 done ----
+[20:45:34] ==== WT172_r3 ====
+platform: CUDA  total charge complex: -6.00
+frames: 400 stored (50 ps apart), analysing 38 from 5.0 ns
+  f   0 5.0 ns  dE_lj= -93.38 dE_coul= -377.80 dE_gb=  370.54  dG=-100.64 kcal/mol
+  f  25 15.0 ns  dE_lj= -89.06 dE_coul= -398.95 dE_gb=  391.04  dG= -96.97 kcal/mol
+{
+  "tag": "WT172_r3",
+  "n_frames": 38,
+  "t_start_ns": 5.0,
+  "dE_lj": -91.4719292069356,
+  "dE_lj_sem": 1.438857389274921,
+  "dG_gb": -91.80268007079988,
+  "dG_gb_sem": 1.377260397291072,
+  "dSASA": -1062.2351819475803,
+  "dG_sa": -7.648093310022578,
+  "dG_total": -101.09380134740988,
+  "dG_total_sem": 2.3384725481481143,
+  "dG_total_sd": 10.193165519621683,
+  "ncont": 216.28947368421052
+}
+[20:45:59] ---- WT172_r3 done ----
+[20:45:59] ==== F16W_r1 ====
+platform: CUDA  total charge complex: -6.00
+frames: 400 stored (50 ps apart), analysing 38 from 5.0 ns
+  f   0 5.0 ns  dE_lj= -67.95 dE_coul= -440.45 dE_gb=  432.53  dG= -75.86 kcal/mol
+  f  25 15.0 ns  dE_lj= -85.58 dE_coul= -383.99 dE_gb=  378.54  dG= -91.03 kcal/mol
+{
+  "tag": "F16W_r1",
+  "n_frames": 38,
+  "t_start_ns": 5.0,
+  "dE_lj": -95.45433618068921,
+  "dE_lj_sem": 2.048308247995831,
+  "dG_gb": -94.5563450689826,
+  "dG_gb_sem": 2.1011483860384494,
+  "dSASA": -1063.8439682356934,
+  "dG_sa": -7.659676571296992,
+  "dG_total": -103.69291607445162,
+  "dG_total_sem": 2.8490423482211735,
+  "dG_total_sd": 12.418687681763915,
+  "ncont": 219.57894736842104
+}
+[20:46:24] ---- F16W_r1 done ----
+[20:46:24] ==== F16W_r2 ====
+platform: CUDA  total charge complex: -6.00
+frames: 400 stored (50 ps apart), analysing 38 from 5.0 ns
+  f   0 5.0 ns  dE_lj= -74.31 dE_coul= -352.33 dE_gb=  363.01  dG= -63.64 kcal/mol
+  f  25 15.0 ns  dE_lj= -82.60 dE_coul= -306.91 dE_gb=  311.49  dG= -78.02 kcal/mol
+{
+  "tag": "F16W_r2",
+  "n_frames": 38,
+  "t_start_ns": 5.0,
+  "dE_lj": -84.06521957551372,
+  "dE_lj_sem": 1.8123959079363041,
+  "dG_gb": -84.57255290704735,
+  "dG_gb_sem": 1.5577906280539593,
+  "dSASA": -958.3669427196684,
+  "dG_sa": -6.900241987581612,
+  "dG_total": -90.03559676231342,
+  "dG_total_sem": 2.4299269233217022,
+  "dG_total_sd": 10.591805898948008,
+  "ncont": 200.68421052631578
+}
+[20:46:49] ---- F16W_r2 done ----
+[20:46:49] ==== F16W_r3 ====
+platform: CUDA  total charge complex: -6.00
+frames: 400 stored (50 ps apart), analysing 38 from 5.0 ns
+  f   0 5.0 ns  dE_lj= -92.36 dE_coul= -521.52 dE_gb=  515.46  dG= -98.42 kcal/mol
+  f  25 15.0 ns  dE_lj=-123.63 dE_coul= -437.31 dE_gb=  449.91  dG=-111.03 kcal/mol
+{
+  "tag": "F16W_r3",
+  "n_frames": 38,
+  "t_start_ns": 5.0,
+  "dE_lj": -101.18620715096313,
+  "dE_lj_sem": 1.504487059116045,
+  "dG_gb": -96.7870276695206,
+  "dG_gb_sem": 1.6037034682459108,
+  "dSASA": -1114.8379185780698,
+  "dG_sa": -8.026833013762102,
+  "dG_total": -104.86173894432223,
+  "dG_total_sem": 2.7733203581417216,
+  "dG_total_sd": 12.088623179203793,
+  "ncont": 245.10526315789474
+}
+[20:47:14] ---- F16W_r3 done ----
+[20:47:14] ==== F16Y_r1 ====
+platform: CUDA  total charge complex: -6.00
+frames: 400 stored (50 ps apart), analysing 38 from 5.0 ns
+  f   0 5.0 ns  dE_lj= -69.90 dE_coul= -441.04 dE_gb=  433.97  dG= -76.97 kcal/mol
+  f  25 15.0 ns  dE_lj= -87.25 dE_coul= -325.25 dE_gb=  337.02  dG= -75.48 kcal/mol
+{
+  "tag": "F16Y_r1",
+  "n_frames": 38,
+  "t_start_ns": 5.0,
+  "dE_lj": -75.57782175960907,
+  "dE_lj_sem": 1.548814847971355,
+  "dG_gb": -76.71667675089871,
+  "dG_gb_sem": 1.40995040480722,
+  "dSASA": -882.0870340390768,
+  "dG_sa": -6.351026645081353,
+  "dG_total": -83.59173231737907,
+  "dG_total_sem": 1.9909236553998453,
+  "dG_total_sd": 8.678235018192522,
+  "ncont": 184.23684210526315
+}
+[20:47:38] ---- F16Y_r1 done ----
+[20:47:38] ==== F16Y_r2 ====
+platform: CUDA  total charge complex: -6.00
+frames: 400 stored (50 ps apart), analysing 38 from 5.0 ns
+  f   0 5.0 ns  dE_lj= -95.71 dE_coul= -367.02 dE_gb=  364.72  dG= -98.00 kcal/mol
+  f  25 15.0 ns  dE_lj= -81.38 dE_coul= -219.67 dE_gb=  223.20  dG= -77.85 kcal/mol
+{
+  "tag": "F16Y_r2",
+  "n_frames": 38,
+  "t_start_ns": 5.0,
+  "dE_lj": -89.52142126068966,
+  "dE_lj_sem": 1.1315884434834727,
+  "dG_gb": -89.29985061459821,
+  "dG_gb_sem": 1.4991800756037166,
+  "dSASA": -999.6287576799544,
+  "dG_sa": -7.197327055295672,
+  "dG_total": -95.24536150768277,
+  "dG_total_sem": 2.180098759583095,
+  "dG_total_sd": 9.502830179961087,
+  "ncont": 214.3684210526316
+}
+[20:48:04] ---- F16Y_r2 done ----
+[20:48:04] ==== F16Y_r3 ====
+platform: CUDA  total charge complex: -6.00
+frames: 400 stored (50 ps apart), analysing 38 from 5.0 ns
+  f   0 5.0 ns  dE_lj= -77.46 dE_coul= -315.10 dE_gb=  314.64  dG= -77.93 kcal/mol
+  f  25 15.0 ns  dE_lj= -81.34 dE_coul= -238.13 dE_gb=  239.04  dG= -80.43 kcal/mol
+{
+  "tag": "F16Y_r3",
+  "n_frames": 38,
+  "t_start_ns": 5.0,
+  "dE_lj": -81.8680524087323,
+  "dE_lj_sem": 2.1631389412305553,
+  "dG_gb": -85.21443552871929,
+  "dG_gb_sem": 2.5103524549466645,
+  "dSASA": -979.5426775994362,
+  "dG_sa": -7.05270727871594,
+  "dG_total": -94.42768244393842,
+  "dG_total_sem": 3.7716965245480423,
+  "dG_total_sd": 16.440443996208494,
+  "ncont": 203.47368421052633
+}
+[20:48:29] ---- F16Y_r3 done ----
+system,n_rep,frames,dE_lj_kcal,dG_GB_kcal,dG_SA_kcal,dG_bind_kcal,sd_over_rep,ddG_vs_WT,n_contacts
+WT172,3,114,-87.72,-87.88,-7.30,-95.44,6.03,+0.00,203
+F16W,3,114,-93.57,-91.97,-7.53,-99.53,8.24,-4.09,222
+F16Y,3,114,-82.32,-83.74,-6.87,-91.09,6.51,+4.35,201
+
+per-replica dG_total:
+  WT172 ['-96.13', '-89.09', '-101.09']
+  F16W ['-103.69', '-90.04', '-104.86']
+  F16Y ['-83.59', '-95.25', '-94.43']
+[20:48:29] ANALYSIS DONE

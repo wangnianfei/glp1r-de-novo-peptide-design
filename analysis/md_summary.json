@@ -1,0 +1,65 @@
+{
+  "n_atoms": 41153,
+  "n_protein_atoms": 2343,
+  "box_mean_A": [
+    74.49,
+    74.49,
+    74.49
+  ],
+  "n_frames": 1000,
+  "total_time_ns": 100.0,
+  "temp_mean_K": 300.35,
+  "temp_sd_K": 1.46,
+  "density_mean_g_mL": 1.0126,
+  "rmsd_A_mean": 1.09,
+  "rmsd_A_sd": 0.17,
+  "rmsd_B_mean": 1.18,
+  "rmsd_B_sd": 0.33,
+  "rmsd_AB_mean": 1.48,
+  "rmsd_AB_sd": 0.28,
+  "rmsf_A_mean": 0.75,
+  "rmsf_A_max": 1.8,
+  "rmsf_B_mean": 0.78,
+  "rmsf_B_max": 3.51,
+  "min_ca_first": 5.04,
+  "min_ca_last": 4.6,
+  "min_ca_mean": 5.13,
+  "min_ca_sd": 0.38,
+  "ca_contacts_first": 25,
+  "ca_contacts_last": 28,
+  "ca_contacts_mean": 24.6,
+  "ca_contacts_sd": 3.7,
+  "bound_frac_pct": 100.0,
+  "interactions": {
+    "ARG12_GLU3": {
+      "mean": 2.86,
+      "sd": 0.54,
+      "pct_lt_4A": 96.4,
+      "pct_lt_35A": 95.2
+    },
+    "ARG93_GLU48": {
+      "mean": 3.27,
+      "sd": 1.05,
+      "pct_lt_4A": 84.0,
+      "pct_lt_35A": 78.0
+    },
+    "GLU40_THR47": {
+      "mean": 5.79,
+      "sd": 1.81,
+      "pct_lt_4A": 15.9,
+      "pct_lt_35A": 12.9
+    },
+    "ASP39_GLU48": {
+      "mean": 6.4,
+      "sd": 1.0,
+      "pct_lt_4A": 0.0,
+      "pct_lt_35A": 0.0
+    },
+    "CYS21_CYS29": {
+      "mean": 2.04,
+      "sd": 0.04,
+      "pct_lt_4A": 100.0,
+      "pct_lt_35A": 100.0
+    }
+  }
+}

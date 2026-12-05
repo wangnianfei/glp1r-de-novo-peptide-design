@@ -1,0 +1,218 @@
+[2026-11-30 23:59:00] [1/4] RFdiffusion: 80 个新骨架 (binder 30-60)
+[2026-11-30 23:59:05,572][__main__][INFO] - Found GPU with device_name Quadro RTX 5000. Will run RFdiffusion on Quadro RTX 5000
+Reading models from /home/wangn/RFdiffusion/rfdiffusion/inference/../../models
+WARNING: You're overriding the checkpoint path from the defaults. Check that the model you're providing can run with the inputs you're providing.
+[2026-11-30 23:59:05,573][rfdiffusion.inference.model_runners][INFO] - Reading checkpoint from models/Complex_base_ckpt.pt
+This is inf_conf.ckpt_path
+models/Complex_base_ckpt.pt
+Assembling -model, -diffuser and -preprocess configs from checkpoint
+USING MODEL CONFIG: self._conf[model][n_extra_block] = 4
+USING MODEL CONFIG: self._conf[model][n_main_block] = 32
+USING MODEL CONFIG: self._conf[model][n_ref_block] = 4
+USING MODEL CONFIG: self._conf[model][d_msa] = 256
+USING MODEL CONFIG: self._conf[model][d_msa_full] = 64
+USING MODEL CONFIG: self._conf[model][d_pair] = 128
+USING MODEL CONFIG: self._conf[model][d_templ] = 64
+USING MODEL CONFIG: self._conf[model][n_head_msa] = 8
+USING MODEL CONFIG: self._conf[model][n_head_pair] = 4
+USING MODEL CONFIG: self._conf[model][n_head_templ] = 4
+USING MODEL CONFIG: self._conf[model][d_hidden] = 32
+USING MODEL CONFIG: self._conf[model][d_hidden_templ] = 32
+USING MODEL CONFIG: self._conf[model][p_drop] = 0.15
+USING MODEL CONFIG: self._conf[model][SE3_param_full] = {'num_layers': 1, 'num_channels': 32, 'num_degrees': 2, 'n_heads': 4, 'div': 4, 'l0_in_features': 8, 'l0_out_features': 8, 'l1_in_features': 3, 'l1_out_features': 2, 'num_edge_features': 32}
+USING MODEL CONFIG: self._conf[model][SE3_param_topk] = {'num_layers': 1, 'num_channels': 32, 'num_degrees': 2, 'n_heads': 4, 'div': 4, 'l0_in_features': 64, 'l0_out_features': 64, 'l1_in_features': 3, 'l1_out_features': 2, 'num_edge_features': 64}
+USING MODEL CONFIG: self._conf[model][freeze_track_motif] = False
+USING MODEL CONFIG: self._conf[model][use_motif_timestep] = True
+USING MODEL CONFIG: self._conf[diffuser][T] = 50
+USING MODEL CONFIG: self._conf[diffuser][b_0] = 0.01
+USING MODEL CONFIG: self._conf[diffuser][b_T] = 0.07
+USING MODEL CONFIG: self._conf[diffuser][schedule_type] = linear
+USING MODEL CONFIG: self._conf[diffuser][so3_type] = igso3
+USING MODEL CONFIG: self._conf[diffuser][crd_scale] = 0.25
+USING MODEL CONFIG: self._conf[diffuser][so3_schedule_type] = linear
+USING MODEL CONFIG: self._conf[diffuser][min_b] = 1.5
+USING MODEL CONFIG: self._conf[diffuser][max_b] = 2.5
+USING MODEL CONFIG: self._conf[diffuser][min_sigma] = 0.02
+USING MODEL CONFIG: self._conf[diffuser][max_sigma] = 1.5
+USING MODEL CONFIG: self._conf[preprocess][sidechain_input] = False
+USING MODEL CONFIG: self._conf[preprocess][motif_sidechain_input] = True
+USING MODEL CONFIG: self._conf[preprocess][d_t1d] = 24
+USING MODEL CONFIG: self._conf[preprocess][d_t2d] = 44
+USING MODEL CONFIG: self._conf[preprocess][prob_self_cond] = 0.5
+USING MODEL CONFIG: self._conf[preprocess][str_self_cond] = True
+USING MODEL CONFIG: self._conf[preprocess][predict_previous] = False
+WARNING: You are changing diffuser.T from the value this model was trained with. Are you sure you know what you are doing?
+[2026-11-30 23:59:26,910][rfdiffusion.inference.model_runners][INFO] - Loading checkpoint.
+[2026-11-30 23:59:27,333][rfdiffusion.diffusion][INFO] - Using cached IGSO3.
+Successful diffuser __init__
+[2026-11-30 23:59:27,426][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_100
+[2026-11-30 23:59:27,426][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_100.pdb already exists.
+[2026-11-30 23:59:27,426][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_101
+[2026-11-30 23:59:27,426][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_101.pdb already exists.
+[2026-11-30 23:59:27,427][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_102
+[2026-11-30 23:59:27,427][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_102.pdb already exists.
+[2026-11-30 23:59:27,427][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_103
+[2026-11-30 23:59:27,427][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_103.pdb already exists.
+[2026-11-30 23:59:27,427][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_104
+[2026-11-30 23:59:27,427][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_104.pdb already exists.
+[2026-11-30 23:59:27,427][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_105
+[2026-11-30 23:59:27,427][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_105.pdb already exists.
+[2026-11-30 23:59:27,427][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_106
+[2026-11-30 23:59:27,427][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_106.pdb already exists.
+[2026-11-30 23:59:27,427][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_107
+[2026-11-30 23:59:27,427][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_107.pdb already exists.
+[2026-11-30 23:59:27,427][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_108
+[2026-11-30 23:59:27,428][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_108.pdb already exists.
+[2026-11-30 23:59:27,428][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_109
+[2026-11-30 23:59:27,428][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_109.pdb already exists.
+[2026-11-30 23:59:27,428][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_110
+[2026-11-30 23:59:27,428][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_110.pdb already exists.
+[2026-11-30 23:59:27,428][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_111
+[2026-11-30 23:59:27,428][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_111.pdb already exists.
+[2026-11-30 23:59:27,428][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_112
+[2026-11-30 23:59:27,428][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_112.pdb already exists.
+[2026-11-30 23:59:27,428][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_113
+[2026-11-30 23:59:27,428][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_113.pdb already exists.
+[2026-11-30 23:59:27,428][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_114
+[2026-11-30 23:59:27,428][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_114.pdb already exists.
+[2026-11-30 23:59:27,428][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_115
+[2026-11-30 23:59:27,429][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_115.pdb already exists.
+[2026-11-30 23:59:27,429][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_116
+[2026-11-30 23:59:27,429][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_116.pdb already exists.
+[2026-11-30 23:59:27,429][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_117
+[2026-11-30 23:59:27,429][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_117.pdb already exists.
+[2026-11-30 23:59:27,429][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_118
+[2026-11-30 23:59:27,429][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_118.pdb already exists.
+[2026-11-30 23:59:27,429][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_119
+[2026-11-30 23:59:27,429][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_119.pdb already exists.
+[2026-11-30 23:59:27,429][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_120
+[2026-11-30 23:59:27,429][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_120.pdb already exists.
+[2026-11-30 23:59:27,429][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_121
+[2026-11-30 23:59:27,429][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_121.pdb already exists.
+[2026-11-30 23:59:27,429][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_122
+[2026-11-30 23:59:27,429][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_122.pdb already exists.
+[2026-11-30 23:59:27,430][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_123
+[2026-11-30 23:59:27,430][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_123.pdb already exists.
+[2026-11-30 23:59:27,430][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_124
+[2026-11-30 23:59:27,430][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_124.pdb already exists.
+[2026-11-30 23:59:27,430][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_125
+[2026-11-30 23:59:27,430][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_125.pdb already exists.
+[2026-11-30 23:59:27,430][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_126
+[2026-11-30 23:59:27,430][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_126.pdb already exists.
+[2026-11-30 23:59:27,430][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_127
+[2026-11-30 23:59:27,430][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_127.pdb already exists.
+[2026-11-30 23:59:27,430][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_128
+[2026-11-30 23:59:27,430][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_128.pdb already exists.
+[2026-11-30 23:59:27,430][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_129
+[2026-11-30 23:59:27,430][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_129.pdb already exists.
+[2026-11-30 23:59:27,430][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_130
+[2026-11-30 23:59:27,430][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_130.pdb already exists.
+[2026-11-30 23:59:27,431][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_131
+[2026-11-30 23:59:27,431][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_131.pdb already exists.
+[2026-11-30 23:59:27,431][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_132
+[2026-11-30 23:59:27,431][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_132.pdb already exists.
+[2026-11-30 23:59:27,431][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_133
+[2026-11-30 23:59:27,431][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_133.pdb already exists.
+[2026-11-30 23:59:27,431][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_134
+[2026-11-30 23:59:27,431][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_134.pdb already exists.
+[2026-11-30 23:59:27,431][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_135
+[2026-11-30 23:59:27,431][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_135.pdb already exists.
+[2026-11-30 23:59:27,431][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_136
+[2026-11-30 23:59:27,431][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_136.pdb already exists.
+[2026-11-30 23:59:27,431][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_137
+[2026-11-30 23:59:27,431][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_137.pdb already exists.
+[2026-11-30 23:59:27,431][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_138
+[2026-11-30 23:59:27,432][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_138.pdb already exists.
+[2026-11-30 23:59:27,432][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_139
+[2026-11-30 23:59:27,432][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_139.pdb already exists.
+[2026-11-30 23:59:27,432][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_140
+[2026-11-30 23:59:27,432][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_140.pdb already exists.
+[2026-11-30 23:59:27,432][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_141
+[2026-11-30 23:59:27,432][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_141.pdb already exists.
+[2026-11-30 23:59:27,432][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_142
+[2026-11-30 23:59:27,432][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_142.pdb already exists.
+[2026-11-30 23:59:27,432][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_143
+[2026-11-30 23:59:27,432][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_143.pdb already exists.
+[2026-11-30 23:59:27,432][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_144
+[2026-11-30 23:59:27,432][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_144.pdb already exists.
+[2026-11-30 23:59:27,432][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_145
+[2026-11-30 23:59:27,432][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_145.pdb already exists.
+[2026-11-30 23:59:27,433][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_146
+[2026-11-30 23:59:27,433][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_146.pdb already exists.
+[2026-11-30 23:59:27,433][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_147
+[2026-11-30 23:59:27,433][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_147.pdb already exists.
+[2026-11-30 23:59:27,433][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_148
+[2026-11-30 23:59:27,433][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_148.pdb already exists.
+[2026-11-30 23:59:27,433][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_149
+[2026-11-30 23:59:27,433][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_149.pdb already exists.
+[2026-11-30 23:59:27,433][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_150
+[2026-11-30 23:59:27,433][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_150.pdb already exists.
+[2026-11-30 23:59:27,433][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_151
+[2026-11-30 23:59:27,433][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_151.pdb already exists.
+[2026-11-30 23:59:27,433][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_152
+[2026-11-30 23:59:27,433][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_152.pdb already exists.
+[2026-11-30 23:59:27,433][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_153
+[2026-11-30 23:59:27,434][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_153.pdb already exists.
+[2026-11-30 23:59:27,434][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_154
+[2026-11-30 23:59:27,434][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_154.pdb already exists.
+[2026-11-30 23:59:27,434][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_155
+[2026-11-30 23:59:27,434][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_155.pdb already exists.
+[2026-11-30 23:59:27,434][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_156
+[2026-11-30 23:59:27,434][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_156.pdb already exists.
+[2026-11-30 23:59:27,434][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_157
+[2026-11-30 23:59:27,434][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_157.pdb already exists.
+[2026-11-30 23:59:27,434][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_158
+[2026-11-30 23:59:27,434][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_158.pdb already exists.
+[2026-11-30 23:59:27,434][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_159
+[2026-11-30 23:59:27,434][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_159.pdb already exists.
+[2026-11-30 23:59:27,434][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_160
+[2026-11-30 23:59:27,434][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_160.pdb already exists.
+[2026-11-30 23:59:27,435][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_161
+[2026-11-30 23:59:27,435][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_161.pdb already exists.
+[2026-11-30 23:59:27,435][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_162
+[2026-11-30 23:59:27,435][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_162.pdb already exists.
+[2026-11-30 23:59:27,435][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_163
+[2026-11-30 23:59:27,435][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_163.pdb already exists.
+[2026-11-30 23:59:27,435][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_164
+[2026-11-30 23:59:27,435][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_164.pdb already exists.
+[2026-11-30 23:59:27,435][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_165
+[2026-11-30 23:59:27,435][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_165.pdb already exists.
+[2026-11-30 23:59:27,435][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_166
+[2026-11-30 23:59:27,435][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_166.pdb already exists.
+[2026-11-30 23:59:27,435][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_167
+[2026-11-30 23:59:27,435][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_167.pdb already exists.
+[2026-11-30 23:59:27,436][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_168
+[2026-11-30 23:59:27,436][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_168.pdb already exists.
+[2026-11-30 23:59:27,436][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_169
+[2026-11-30 23:59:27,436][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_169.pdb already exists.
+[2026-11-30 23:59:27,436][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_170
+[2026-11-30 23:59:27,436][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_170.pdb already exists.
+[2026-11-30 23:59:27,436][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_171
+[2026-11-30 23:59:27,436][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_171.pdb already exists.
+[2026-11-30 23:59:27,436][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_172
+[2026-11-30 23:59:27,436][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_172.pdb already exists.
+[2026-11-30 23:59:27,436][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_173
+[2026-11-30 23:59:27,436][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_173.pdb already exists.
+[2026-11-30 23:59:27,436][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_174
+[2026-11-30 23:59:27,436][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_174.pdb already exists.
+[2026-11-30 23:59:27,436][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_175
+[2026-11-30 23:59:27,437][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_175.pdb already exists.
+[2026-11-30 23:59:27,437][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_176
+[2026-11-30 23:59:27,437][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_176.pdb already exists.
+[2026-11-30 23:59:27,437][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_177
+[2026-11-30 23:59:27,437][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_177.pdb already exists.
+[2026-11-30 23:59:27,437][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_178
+[2026-11-30 23:59:27,437][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_178.pdb already exists.
+[2026-11-30 23:59:27,437][__main__][INFO] - Making design /home/wangn/glp1r_project/output/06_rfdiffusion/design_179
+[2026-11-30 23:59:27,437][__main__][INFO] - (cautious mode) Skipping this design because /home/wangn/glp1r_project/output/06_rfdiffusion/design_179.pdb already exists.
+[2026-11-30 23:59:28] [2/4] ProteinMPNN: 每骨架 3 条序列
+[2026-12-01 00:01:19]   MPNN 20/80
+[2026-12-01 00:03:13]   MPNN 40/80
+[2026-12-01 00:05:08]   MPNN 60/80
+[2026-12-01 00:06:22]   MPNN 80/80
+[2026-12-01 00:06:22] [2/4] MPNN 完成: 80 个骨架
+[2026-12-01 00:06:22] [3/4] 汇总 ColabFold 输入
+>>> 生成 240 条复合物输入 -> /home/wangn/glp1r_project/output/08_colabfold/all_designs.fasta
+[2026-12-01 00:06:22] [3/4] ColabFold 预测 240 个复合物
+/home/wangn/miniconda3/envs/colabfold/lib/python3.13/site-packages/alphafold/model/modules_multimer.py:114: UserWarning: Explicitly requested dtype int64 requested in broadcasted_iota is not available, and will be truncated to dtype int32. To enable more dtypes, set the jax_enable_x64 configuration option or the JAX_ENABLE_X64 shell environment variable. See https://github.com/jax-ml/jax#current-gotchas for more.
+  iota = jax.lax.broadcasted_iota(jnp.int64, logits.shape, axis)

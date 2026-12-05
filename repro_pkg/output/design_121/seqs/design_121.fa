@@ -1,0 +1,8 @@
+>design_121, score=2.7791, global_score=2.1653, fixed_chains=['A'], designed_chains=['B'], model_name=v_48_020, git_hash=8907e6671bfbfc92303b5f79c4b5e6ce47cdef57, seed=985
+GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+>T=0.1, sample=1, score=1.2994, global_score=1.7425, seq_recovery=0.0714
+GSVGEWWRQQAAELLAQSPETQRAQGSPLARAWLAAAQEAYS
+>T=0.1, sample=2, score=1.1337, global_score=1.7104, seq_recovery=0.0952
+GPVAEAWRAAAAALLAQSPEAQRAGGSALARAHLAAAQAAYG
+>T=0.1, sample=3, score=1.2168, global_score=1.7073, seq_recovery=0.0952
+GPVGAWWRAEAERVLALTPEAQRALGSELARRYLRRAQAAYG

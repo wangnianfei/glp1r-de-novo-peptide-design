@@ -1,0 +1,70 @@
+[2026-12-01 23:57:38] 全新 MSA 确认 3 条
+
+WARNING: You are welcome to use the default MSA server, however keep in mind that it's a
+limited shared resource only capable of processing a few thousand MSAs per day. Please
+submit jobs only from a single IP address. We reserve the right to limit access to the
+server case-by-case when usage exceeds fair use. If you require more MSAs: You can 
+precompute all MSAs with `colabfold_search` or host your own API and pass it to `--host-url`
+
+2026-12-01 23:57:39,352 Running colabfold 1.6.3
+2026-12-01 23:57:39,706 Running on GPU
+2026-12-01 23:57:39,813 Found 5 citations for tools or databases
+2026-12-01 23:57:39,814 Query 1/3: confirm_F16W (length 134)
+  0%|          | 0/300 [elapsed: 00:00 remaining: ?]SUBMIT:   0%|          | 0/300 [elapsed: 00:00 remaining: ?]PENDING:   0%|          | 0/300 [elapsed: 00:02 remaining: ?]                                                             PENDING:   0%|          | 0/300 [elapsed: 00:02 remaining: ?]RUNNING:   0%|          | 0/300 [elapsed: 00:13 remaining: ?]RUNNING:   3%|▎         | 10/300 [elapsed: 00:13 remaining: 06:29]                                                                  RUNNING:   3%|▎         | 10/300 [elapsed: 00:13 remaining: 06:29]RUNNING:   3%|▎         | 10/300 [elapsed: 00:19 remaining: 06:29]RUNNING:   5%|▌         | 15/300 [elapsed: 00:19 remaining: 06:01]                                                                  RUNNING:   5%|▌         | 15/300 [elapsed: 00:19 remaining: 06:01]RUNNING:   5%|▌         | 15/300 [elapsed: 00:31 remaining: 06:01]RUNNING:   8%|▊         | 25/300 [elapsed: 00:31 remaining: 05:39]                                                                  RUNNING:   8%|▊         | 25/300 [elapsed: 00:31 remaining: 05:39]RUNNING:   8%|▊         | 25/300 [elapsed: 00:42 remaining: 05:39]RUNNING:  12%|█▏        | 35/300 [elapsed: 00:42 remaining: 05:09]                                                                  RUNNING:  12%|█▏        | 35/300 [elapsed: 00:42 remaining: 05:09]COMPLETE:  12%|█▏        | 35/300 [elapsed: 00:55 remaining: 05:09]COMPLETE: 100%|██████████| 300/300 [elapsed: 00:55 remaining: 00:00]COMPLETE: 100%|██████████| 300/300 [elapsed: 00:57 remaining: 00:00]
+2026-12-01 23:57:42,668 Sleeping for 10s. Reason: PENDING
+2026-12-01 23:57:53,542 Sleeping for 5s. Reason: RUNNING
+2026-12-01 23:57:59,391 Sleeping for 10s. Reason: RUNNING
+2026-12-01 23:58:11,459 Sleeping for 10s. Reason: RUNNING
+2026-12-01 23:58:22,305 Sleeping for 10s. Reason: RUNNING
+  0%|          | 0/300 [elapsed: 00:00 remaining: ?]SUBMIT:   0%|          | 0/300 [elapsed: 00:00 remaining: ?]PENDING:   0%|          | 0/300 [elapsed: 00:01 remaining: ?]                                                             PENDING:   0%|          | 0/300 [elapsed: 00:01 remaining: ?]RUNNING:   0%|          | 0/300 [elapsed: 00:07 remaining: ?]RUNNING:   2%|▏         | 5/300 [elapsed: 00:07 remaining: 07:02]                                                                 RUNNING:   2%|▏         | 5/300 [elapsed: 00:07 remaining: 07:02]RUNNING:   2%|▏         | 5/300 [elapsed: 00:14 remaining: 07:02]RUNNING:   4%|▎         | 11/300 [elapsed: 00:14 remaining: 06:12]                                                                  RUNNING:   4%|▎         | 11/300 [elapsed: 00:14 remaining: 06:12]RUNNING:   4%|▎         | 11/300 [elapsed: 00:22 remaining: 06:12]RUNNING:   6%|▌         | 17/300 [elapsed: 00:22 remaining: 06:23]                                                                  RUNNING:   6%|▌         | 17/300 [elapsed: 00:22 remaining: 06:23]COMPLETE:   6%|▌         | 17/300 [elapsed: 00:31 remaining: 06:23]COMPLETE: 100%|██████████| 300/300 [elapsed: 00:31 remaining: 00:00]COMPLETE: 100%|██████████| 300/300 [elapsed: 00:33 remaining: 00:00]
+/home/wangn/miniconda3/envs/colabfold/lib/python3.13/site-packages/alphafold/model/modules_multimer.py:114: UserWarning: Explicitly requested dtype int64 requested in broadcasted_iota is not available, and will be truncated to dtype int32. To enable more dtypes, set the jax_enable_x64 configuration option or the JAX_ENABLE_X64 shell environment variable. See https://github.com/jax-ml/jax#current-gotchas for more.
+  iota = jax.lax.broadcasted_iota(jnp.int64, logits.shape, axis)
+E1202 00:00:50.522407   16050 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-12-01 23:58:38,322 Sleeping for 5s. Reason: PENDING
+2026-12-01 23:58:44,348 Sleeping for 6s. Reason: RUNNING
+2026-12-01 23:58:51,567 Sleeping for 6s. Reason: RUNNING
+2026-12-01 23:59:00,152 Sleeping for 8s. Reason: RUNNING
+2026-12-02 00:13:47,872 alphafold2_multimer_v3_model_1_seed_000 recycle=0 pLDDT=94.1 pTM=0.861 ipTM=0.828
+2026-12-02 00:22:23,698 alphafold2_multimer_v3_model_1_seed_000 recycle=1 pLDDT=95.9 pTM=0.886 ipTM=0.873 tol=0.504
+2026-12-02 00:30:58,944 alphafold2_multimer_v3_model_1_seed_000 recycle=2 pLDDT=95.9 pTM=0.881 ipTM=0.865 tol=0.0712
+2026-12-02 00:30:58,944 alphafold2_multimer_v3_model_1_seed_000 took 1818.5s (2 recycles)
+2026-12-02 00:30:58,955 reranking models by 'multimer' metric
+2026-12-02 00:30:58,955 rank_001_alphafold2_multimer_v3_model_1_seed_000 pLDDT=95.9 pTM=0.881 ipTM=0.865 ipSAE=0.761 pDockQ2=0.88
+2026-12-02 00:30:59,336 Query 2/3: confirm_F16Y (length 134)
+  0%|          | 0/300 [elapsed: 00:00 remaining: ?]SUBMIT:   0%|          | 0/300 [elapsed: 00:00 remaining: ?]PENDING:   0%|          | 0/300 [elapsed: 00:01 remaining: ?]                                                             PENDING:   0%|          | 0/300 [elapsed: 00:01 remaining: ?]RUNNING:   0%|          | 0/300 [elapsed: 00:13 remaining: ?]RUNNING:   3%|▎         | 9/300 [elapsed: 00:13 remaining: 07:28]                                                                 RUNNING:   3%|▎         | 9/300 [elapsed: 00:13 remaining: 07:28]RUNNING:   3%|▎         | 9/300 [elapsed: 00:19 remaining: 07:28]RUNNING:   5%|▍         | 14/300 [elapsed: 00:19 remaining: 06:37]                                                                  RUNNING:   5%|▍         | 14/300 [elapsed: 00:19 remaining: 06:37]RUNNING:   5%|▍         | 14/300 [elapsed: 00:28 remaining: 06:37]RUNNING:   7%|▋         | 22/300 [elapsed: 00:28 remaining: 05:47]                                                                  RUNNING:   7%|▋         | 22/300 [elapsed: 00:28 remaining: 05:47]RUNNING:   7%|▋         | 22/300 [elapsed: 00:39 remaining: 05:47]RUNNING:  10%|█         | 31/300 [elapsed: 00:39 remaining: 05:31]                                                                  RUNNING:  10%|█         | 31/300 [elapsed: 00:39 remaining: 05:31]COMPLETE:  10%|█         | 31/300 [elapsed: 00:50 remaining: 05:31]COMPLETE: 100%|██████████| 300/300 [elapsed: 00:50 remaining: 00:00]COMPLETE: 100%|██████████| 300/300 [elapsed: 00:52 remaining: 00:00]
+2026-12-02 00:31:01,184 Sleeping for 9s. Reason: PENDING
+2026-12-02 00:31:13,213 Sleeping for 5s. Reason: RUNNING
+2026-12-02 00:31:19,221 Sleeping for 8s. Reason: RUNNING
+2026-12-02 00:31:28,118 Sleeping for 9s. Reason: RUNNING
+2026-12-02 00:31:38,984 Sleeping for 9s. Reason: RUNNING
+  0%|          | 0/300 [elapsed: 00:00 remaining: ?]SUBMIT:   0%|          | 0/300 [elapsed: 00:00 remaining: ?]PENDING:   0%|          | 0/300 [elapsed: 00:00 remaining: ?]                                                             PENDING:   0%|          | 0/300 [elapsed: 00:00 remaining: ?]RUNNING:   0%|          | 0/300 [elapsed: 00:06 remaining: ?]RUNNING:   2%|▏         | 5/300 [elapsed: 00:06 remaining: 06:46]                                                                 RUNNING:   2%|▏         | 5/300 [elapsed: 00:06 remaining: 06:46]RUNNING:   2%|▏         | 5/300 [elapsed: 00:16 remaining: 06:46]RUNNING:   4%|▍         | 13/300 [elapsed: 00:16 remaining: 05:51]                                                                  RUNNING:   4%|▍         | 13/300 [elapsed: 00:16 remaining: 05:51]COMPLETE:   4%|▍         | 13/300 [elapsed: 00:27 remaining: 05:51]COMPLETE: 100%|██████████| 300/300 [elapsed: 00:27 remaining: 00:00]COMPLETE: 100%|██████████| 300/300 [elapsed: 00:30 remaining: 00:00]
+2026-12-02 00:31:52,710 Sleeping for 5s. Reason: PENDING
+2026-12-02 00:31:58,757 Sleeping for 8s. Reason: RUNNING
+2026-12-02 00:32:08,010 Sleeping for 10s. Reason: RUNNING
+2026-12-02 00:40:58,156 alphafold2_multimer_v3_model_1_seed_000 recycle=0 pLDDT=93.9 pTM=0.859 ipTM=0.822
+2026-12-02 00:49:33,765 alphafold2_multimer_v3_model_1_seed_000 recycle=1 pLDDT=95.7 pTM=0.883 ipTM=0.867 tol=0.599
+2026-12-02 00:58:09,346 alphafold2_multimer_v3_model_1_seed_000 recycle=2 pLDDT=95.6 pTM=0.879 ipTM=0.861 tol=0.0479
+2026-12-02 00:58:09,346 alphafold2_multimer_v3_model_1_seed_000 took 1546.5s (2 recycles)
+2026-12-02 00:58:09,356 reranking models by 'multimer' metric
+2026-12-02 00:58:09,356 rank_001_alphafold2_multimer_v3_model_1_seed_000 pLDDT=95.6 pTM=0.879 ipTM=0.861 ipSAE=0.737 pDockQ2=0.861
+2026-12-02 00:58:09,721 Query 3/3: confirm_mpnn_13T_16W_28L_31K (length 134)
+  0%|          | 0/300 [elapsed: 00:00 remaining: ?]SUBMIT:   0%|          | 0/300 [elapsed: 00:00 remaining: ?]PENDING:   0%|          | 0/300 [elapsed: 00:02 remaining: ?]                                                             PENDING:   0%|          | 0/300 [elapsed: 00:02 remaining: ?]RUNNING:   0%|          | 0/300 [elapsed: 00:13 remaining: ?]RUNNING:   3%|▎         | 10/300 [elapsed: 00:13 remaining: 06:39]                                                                  RUNNING:   3%|▎         | 10/300 [elapsed: 00:13 remaining: 06:39]RUNNING:   3%|▎         | 10/300 [elapsed: 00:22 remaining: 06:39]RUNNING:   6%|▌         | 18/300 [elapsed: 00:22 remaining: 05:52]                                                                  RUNNING:   6%|▌         | 18/300 [elapsed: 00:22 remaining: 05:52]RUNNING:   6%|▌         | 18/300 [elapsed: 00:29 remaining: 05:52]RUNNING:   8%|▊         | 24/300 [elapsed: 00:29 remaining: 05:33]                                                                  RUNNING:   8%|▊         | 24/300 [elapsed: 00:29 remaining: 05:33]RUNNING:   8%|▊         | 24/300 [elapsed: 00:36 remaining: 05:33]RUNNING:  10%|█         | 30/300 [elapsed: 00:36 remaining: 05:20]                                                                  RUNNING:  10%|█         | 30/300 [elapsed: 00:36 remaining: 05:20]RUNNING:  10%|█         | 30/300 [elapsed: 00:44 remaining: 05:20]RUNNING:  12%|█▏        | 36/300 [elapsed: 00:44 remaining: 05:23]                                                                  RUNNING:  12%|█▏        | 36/300 [elapsed: 00:44 remaining: 05:23]COMPLETE:  12%|█▏        | 36/300 [elapsed: 00:51 remaining: 05:23]COMPLETE: 100%|██████████| 300/300 [elapsed: 00:51 remaining: 00:00]COMPLETE: 100%|██████████| 300/300 [elapsed: 00:52 remaining: 00:00]
+2026-12-02 00:58:12,285 Sleeping for 10s. Reason: PENDING
+2026-12-02 00:58:23,510 Sleeping for 8s. Reason: RUNNING
+2026-12-02 00:58:32,590 Sleeping for 6s. Reason: RUNNING
+2026-12-02 00:58:39,424 Sleeping for 6s. Reason: RUNNING
+2026-12-02 00:58:46,265 Sleeping for 6s. Reason: RUNNING
+2026-12-02 00:58:54,091 Sleeping for 6s. Reason: RUNNING
+  0%|          | 0/300 [elapsed: 00:00 remaining: ?]SUBMIT:   0%|          | 0/300 [elapsed: 00:00 remaining: ?]PENDING:   0%|          | 0/300 [elapsed: 00:00 remaining: ?]                                                             PENDING:   0%|          | 0/300 [elapsed: 00:00 remaining: ?]RUNNING:   0%|          | 0/300 [elapsed: 00:07 remaining: ?]RUNNING:   2%|▏         | 6/300 [elapsed: 00:07 remaining: 06:16]                                                                 RUNNING:   2%|▏         | 6/300 [elapsed: 00:07 remaining: 06:16]RUNNING:   2%|▏         | 6/300 [elapsed: 00:17 remaining: 06:16]RUNNING:   5%|▌         | 15/300 [elapsed: 00:17 remaining: 05:32]                                                                  RUNNING:   5%|▌         | 15/300 [elapsed: 00:17 remaining: 05:32]RUNNING:   5%|▌         | 15/300 [elapsed: 00:27 remaining: 05:32]RUNNING:   8%|▊         | 24/300 [elapsed: 00:27 remaining: 05:14]                                                                  RUNNING:   8%|▊         | 24/300 [elapsed: 00:27 remaining: 05:14]COMPLETE:   8%|▊         | 24/300 [elapsed: 00:39 remaining: 05:14]COMPLETE: 100%|██████████| 300/300 [elapsed: 00:39 remaining: 00:00]COMPLETE: 100%|██████████| 300/300 [elapsed: 00:40 remaining: 00:00]
+2026-12-02 00:59:03,475 Sleeping for 6s. Reason: PENDING
+2026-12-02 00:59:10,321 Sleeping for 9s. Reason: RUNNING
+2026-12-02 00:59:20,352 Sleeping for 9s. Reason: RUNNING
+2026-12-02 00:59:30,326 Sleeping for 7s. Reason: RUNNING
+2026-12-02 01:08:19,051 alphafold2_multimer_v3_model_1_seed_000 recycle=0 pLDDT=94.1 pTM=0.861 ipTM=0.828
+2026-12-02 01:16:55,757 alphafold2_multimer_v3_model_1_seed_000 recycle=1 pLDDT=95.8 pTM=0.884 ipTM=0.871 tol=0.659
+2026-12-02 01:25:31,341 alphafold2_multimer_v3_model_1_seed_000 recycle=2 pLDDT=95.8 pTM=0.881 ipTM=0.867 tol=0.0743
+2026-12-02 01:25:31,341 alphafold2_multimer_v3_model_1_seed_000 took 1547.6s (2 recycles)
+2026-12-02 01:25:31,352 reranking models by 'multimer' metric
+2026-12-02 01:25:31,352 rank_001_alphafold2_multimer_v3_model_1_seed_000 pLDDT=95.8 pTM=0.881 ipTM=0.867 ipSAE=0.777 pDockQ2=0.88
+2026-12-02 01:25:31,753 Done
+[2026-12-02 01:25:33] 完成 -> /home/wangn/glp1r_project/output/12_opt_mpnn/confirm/results

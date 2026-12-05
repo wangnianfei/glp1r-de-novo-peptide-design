@@ -1,0 +1,26 @@
+>parent_172_3, score=1.2668, global_score=1.5937, fixed_chains=['A'], designed_chains=['B'], model_name=v_48_020, git_hash=8907e6671bfbfc92303b5f79c4b5e6ce47cdef57, seed=986
+SSLLQELLREEQALKFLEEQVARYRAAQAARAAA
+>T=0.1, sample=1, score=1.1012, global_score=1.5695, seq_recovery=0.6923
+SSLLQELLREEQALKRLAELVARYRAAQAAAAAA
+>T=0.1, sample=2, score=1.1287, global_score=1.5545, seq_recovery=0.6154
+SSLLQELLAEEQALKRLAELVARYRAAQAAAAAA
+>T=0.1, sample=3, score=1.1335, global_score=1.5951, seq_recovery=0.3846
+SSLLQELLAEEQALKRLAEIVARINAARAAAAAA
+>T=0.1, sample=4, score=1.1066, global_score=1.5971, seq_recovery=0.5385
+SSLLQELLAEEQALKRLAELVARYRAALAAAAAA
+>T=0.1, sample=5, score=1.1215, global_score=1.5968, seq_recovery=0.6923
+SSLLQELLAEEQALKRLEELVARYRAAQAAAAAA
+>T=0.1, sample=6, score=1.0712, global_score=1.5613, seq_recovery=0.6154
+SSLLQELLREEQALKRLAELVARYRAARAAAAAA
+>T=0.1, sample=7, score=1.0753, global_score=1.5929, seq_recovery=0.5385
+SSLLQELLAEEQALKRLAELVARYRAALAAAAAA
+>T=0.1, sample=8, score=1.2128, global_score=1.6046, seq_recovery=0.5385
+SSLLQELLRLEQALKALAERVARIRAAQAAAAAA
+>T=0.1, sample=9, score=1.0726, global_score=1.5818, seq_recovery=0.4615
+SSLLQELLREEQALKRLAELVARINAARAAAAAA
+>T=0.1, sample=10, score=1.0868, global_score=1.5763, seq_recovery=0.5385
+SSLLQELLREEQALKRLAELVARYNAARAAAAAA
+>T=0.1, sample=11, score=1.1189, global_score=1.6073, seq_recovery=0.5385
+SSLLQELLREEQALKRLAELVARYNAARAAAAAA
+>T=0.1, sample=12, score=1.0779, global_score=1.5699, seq_recovery=0.5385
+SSLLQELLAEEQALKALAERVARYRAALAAAAAA

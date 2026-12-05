@@ -1,0 +1,19 @@
+# Large binary MD trajectory exceeding GitHub 100 MB single-file limit
+# (Extracted 100 ns timeseries, RMSF, and summary metrics are committed in analysis/)
+repro_pkg/md/traj.dcd
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python / R temporary artifacts
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+
+# Temporary PDF page preview renders
+page*_v*.png
